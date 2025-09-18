@@ -76,31 +76,4 @@ Matplotlib, Seaborn – Visualization
 
 Scikit-learn – Machine learning models
 
-🚀 How to Run
-
-Clone the repository
-
-git clone https://github.com/YourUsername/Student-Score-Prediction.git
-cd Student-Score-Prediction
-
-
-Install dependencies
-
-pip install -r requirements.txt
-
-
-Run the notebook
-
-jupyter notebook Student_Score_Prediction.ipynb
-
-📌 Future Improvements
-
-Explore additional ML models (Random Forest, Gradient Boosting).
-
-Perform hyperparameter tuning.
-
-Deploy as a simple web app (Flask/Streamlit).
-
-📜 License
-
-This project is open-source and available under the MIT License.
+ open-source and available under the MIT License.
